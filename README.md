@@ -4,7 +4,7 @@ This project is a complete, industry-standard end-to-end data analytics workflow
 ## Project Overview
 The goal of this project is to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
 
-1. Data Preparation, Modeling & EDA - clean and transform, find and delete duplicates, create new rows using Pandas(Python).
+1. Data Preparation, Modeling & EDA - clean and transform, find and delete duplicates, create new rows using Pandas(Python).                      Link - CSTA_python_script.ipynb
 
 2. Business/Data Analytics - Simulate business transactions and run queries to extract insights on customer segments, loyalty, and purchase drivers.
 
