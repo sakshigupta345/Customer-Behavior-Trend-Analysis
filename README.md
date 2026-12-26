@@ -17,16 +17,15 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 
 ## Business Recommendations
 
-1. Boost Subscriptions - As only 27% of the customers have subscriptions, come up with more lucrative subscription offers to increase their share.
+1. Boost Subscriptions - Uncovered a 73% non-subscriber conversion opportunity (only 27% current adoption) and proposed high-value membership incentives—such as bundled discounts and priority shipping—to drive recurring revenue.
 
-2. Customer Loyalty Programs - 701 returning customers could be converted into loyal customers with targeted offers and programs
+2. Targeted Loyalty framework - Identified 701 repeat buyers with high retention potential and a potential loyalty framework—combining tiered rewards and personalized offers—to increase customer lifetime value (CLV) and repeat purchase frequency.
 
-3. Discount Policy - with most sales occurring during the spring(>1000) season, policy should be designed to boost sales in that period
+3. Seasonal Discount Policy: Pinpointed Spring as the peak sales period (1,000+ orders), recommended structuring targeted seasonal promotions—such as minimum-spend tiered discounts and bundle deals—to maximize average order value during peak demand while preserving profit margins.
 
-4. Product Positioning - Top-rated categories clothing and accessories with 104K and 70K in revenue respectively, they should be highlighted in campaigns to new customers
+4. Product Positioning & Acquisition: Identified Clothing ($104K revenue) and Accessories ($70K revenue) as top-performing, highest-rated categories, recommended featuring these hero categories in new-customer acquisition campaigns and homepage merchandising to accelerate first-time conversions.
 
-5. Targeted Marketing - Focus efforts on high-revenue age group, i.e Young Adults with 60K+ in revenue, and increase free-shipping users. 
-
+5. Targeted Marketing & Fulfillment Perks: Identified Young Adults ($60K+ revenue) as the highest-spending demographic; recommended concentrating digital ad spend on this cohort while introducing free-shipping thresholds to boost conversion rates and expand free-shipping adoption.
 
 
 
