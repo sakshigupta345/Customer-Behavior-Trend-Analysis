@@ -6,7 +6,7 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 
 1. Data Preparation, Modeling & EDA - clean and transform, find and delete duplicates, create new rows using Pandas(Python).            [Python-script](https://github.com/sakshigupta345/Customer-Behavior-Trend-Analysis/blob/dee8c56304ea0ad02cce62968d88c399e2b6104e/CSTA_python_script.ipynb)
 
-2. Business/Data Analytics - Simulate business transactions and run queries to extract insights on customer segments, loyalty, and purchase drivers.   [SQL script](https://github.com/sakshigupta345/Customer-Behavior-Trend-Analysis/blob/ff7f8f3985417ddfb1176ad9feca7d698056e789/CSTA-SQL%20Business%20Analysis.pdf)
+2. Business/Data Analytics - Simulate business transactions and run queries to extract insights on customer segments, loyalty, and purchase drivers.   [SQL script](https://github.com/sakshigupta345/Customer-Behavior-Trend-Analysis/blob/ff7f8f3985417ddfb1176ad9feca7d698056e789/CSTA-SQL%20Business%20Analysis.pdf)   [Business Analysis(with results)](https://github.com/sakshigupta345/Customer-Behavior-Trend-Analysis/blob/3dc4700fd769ac1082c69faaa16b0db567e4405f/CSTA-SQL%20Business%20Analysis.pdf)
 
 3. Visualization & Insights - Build an interactive dashboard with KPIs using Power BI that highlights key patterns and trends, enabling stakeholders to make data-driven decisions. [PBI Dashboard](https://github.com/sakshigupta345/Customer-Behavior-Trend-Analysis/blob/ff7f8f3985417ddfb1176ad9feca7d698056e789/Customer%20Behavior%20Dashboard.pbix)
 
